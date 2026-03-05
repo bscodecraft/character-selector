@@ -1,4 +1,4 @@
-const characters = ["Garfield","Odie","Nermal","Pooky","Jon"];
+const characters = ["Garfield", "Odie", "Nermal", "Pooky", "Jon", "Arlene", "Liz", "Binky"];
 
 const select = document.getElementById("characterSelect");
 const image = document.getElementById("characterImage");
